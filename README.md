@@ -26,7 +26,7 @@
 
 ## 📫 Connect with me
 
-* GitHub: https://github.com/Hamsa786
+* GitHub: https://github.com/HamsaBhargav
 
 ---
 
