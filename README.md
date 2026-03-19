@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋, I'm Hamsa Bhargav
 
-<!--
-**Hamsa786/Hamsa786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Final Year Student at MVGR College of Engineering
+💻 Full Stack Developer & AI Enthusiast
+🚀 Building real-world projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+
+* Python, Java, JavaScript
+* HTML, CSS, React
+* Flask, Git, GitHub
+* Machine Learning (YOLOv5, CNN)
+
+---
+
+## 📌 Projects
+
+* 🎵 Media Player App
+* 💰 Expense Tracker
+* 📊 Crypto Tracker
+* 🧠 Skin Cancer Detection (ML + Quantum)
+
+---
+
+## 📫 Connect with me
+
+* GitHub: https://github.com/Hamsa786
+
+---
+
+⭐ Always learning and building!
